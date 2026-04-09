@@ -1,0 +1,50 @@
+[
+  {
+    "leagueName": "Premier League",
+    "leagueIcon": "https://example.com/premier_league_logo.png",
+    "teamA": "Manchester United",
+    "teamAIcon": "https://example.com/manu_logo.png",
+    "teamB": "Liverpool",
+    "teamBIcon": "https://example.com/liverpool_logo.png",
+    "channelURL": "http://example.com/live/channel1.m3u8",
+    "links": [
+      {
+        "linkName": "HD Stream 1",
+        "linkURL": "https://www.link1.com/stream1"
+      },
+      {
+        "linkName": "HD Stream 2",
+        "linkURL": "https://www.link2.com/stream2"
+      },
+      {
+        "linkName": "Backup Stream",
+        "linkURL": "https://www.link3.com/stream3"
+      }
+    ],
+    "eventDateTime": "2026-04-10T20:00:00+04:00"
+  },
+  {
+    "leagueName": "La Liga",
+    "leagueIcon": "https://example.com/la_liga_logo.png",
+    "teamA": "Real Madrid",
+    "teamAIcon": "https://example.com/realmadrid_logo.png",
+    "teamB": "Barcelona",
+    "teamBIcon": "https://example.com/barcelona_logo.png",
+    "channelURL": "http://example.com/live/channel2.m3u8",
+    "links": [
+      {
+        "linkName": "HD Stream A",
+        "linkURL": "https://www.linkA.com/streamA"
+      },
+      {
+        "linkName": "HD Stream B",
+        "linkURL": "https://www.linkB.com/streamB"
+      },
+      {
+        "linkName": "Backup Stream",
+        "linkURL": "https://www.linkC.com/streamC"
+      }
+    ],
+    "eventDateTime": "2026-04-11T22:00:00+04:00"
+  }
+]
